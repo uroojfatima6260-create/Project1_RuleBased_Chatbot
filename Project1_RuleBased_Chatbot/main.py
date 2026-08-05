@@ -6,8 +6,7 @@ from src.chatbot import RuleBasedChatbot
 
 def main():
     bot = RuleBasedChatbot(name="DecodeBot")
-
-    print("=" * 60)
+print("=" * 60)
     print(f"🤖 Welcome to {bot.name} (DecodeLabs Project 1)")
     print("Type 'help' for guidance, or 'exit' / 'quit' to terminate.")
     print("=" * 60 + "\n")
